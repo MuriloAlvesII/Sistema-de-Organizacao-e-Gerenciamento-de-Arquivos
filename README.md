@@ -1,4 +1,4 @@
-SOGA - Sistema de Organização e Gerenciamento de Arquivos
+# SOGA - Sistema de Organização e Gerenciamento de Arquivos
 
 Integrantes: Pedro Lucas Alves Fernandes - Pedro Emanuel do Nascimento Lima - Murilo Alves de Lima - Kauã Fernandes do Rêgo
 
